@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Aniversário do Ravi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+      <span class="tag">
+        🎉 Você foi convidado
+      </span>
+
+      <h1>
+        Aniversário do Ravi
+      </h1>
+
+      <p class="subtitle">
+        Venha comemorar um dia muito especial
+        com o nosso pequeno poderoso chefinho 👶💼
+      </p>
+
+      <img
+        src="assets/ravi.webp"
+        alt="Ravi"
+        class="ravi-image"
+      />
+
+      <div class="event-card">
+
+        <div class="event-item">
+          <span>📅</span>
+          <p>23 de Maio</p>
+        </div>
+
+        <div class="event-item">
+          <span>⏰</span>
+          <p>14:00</p>
+        </div>
+
+        <div class="event-item">
+          <span>📍</span>
+          <p>Balneário da Lau, Hélio2</p>
+        </div>
+
+      </div>
+
+      <button class="confirm-btn" id="openModal">
+        Confirmar presença
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <div class="modal" id="modal">
+
+    <div class="modal-content">
+
+      <button class="close-btn" id="closeModal">
+        ×
+      </button>
+
+      <h2>
+        Confirmar presença 🎉
+      </h2>
+
+
+      <!--nesse formulário está a integração com formspree -->
+    <form 
+        id="formulario"
+        action="https://formspree.io/f/xeennwea"
+        method="POST"
+        >
+
+    <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Digite seu nome"
+            required
+        />
+
+        <input 
+        type="hidden" 
+        name="_next" 
+        value="https://seusite.com"
+        />
+
+        <button type="submit">
+            Confirmar presença
+        </button>
+
+    </form>
+
+      <p id="message"></p>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
